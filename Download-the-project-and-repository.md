@@ -1,4 +1,4 @@
-## Download the project and repository
+### How to get the POEX project
 
 Open git bash, copy below line and run it in the opened git bash:
 
