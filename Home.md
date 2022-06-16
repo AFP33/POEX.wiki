@@ -11,4 +11,4 @@ The POEX project give you access to PE file to exploring into PE-Format and it's
   - [[Access to IMAGE_FILE_HEADER]]
   - [[Access to IMAGE_OPTIONAL_HEADER]]
      - [[Access to IMAGE_DATA_DIRECTORY]]
-- Access to IMAGE_SECTION_HEADER
+- [[Access to IMAGE_SECTION_HEADER]]
