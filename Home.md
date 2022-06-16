@@ -4,7 +4,7 @@ The POEX project give you access to PE file to exploring into PE-Format and it's
 
 ## Content Table
 - [[Download the project and repository]]
-- Build the project
+- [[Build the project]]
 - Add sample console project to the project
 - Access to IMAGE_DOS_HEADER
 - Access to IMAGE_NT_HEADER
