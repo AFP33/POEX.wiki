@@ -18,3 +18,4 @@ The POEX project give you access to PE file to exploring into PE-Format and it's
 - [[Image Exception Directory]]
 - [[Image TLS Directory]]
 - [[Image Load Config Directory]]
+- [[Image Base Relocation Directory]]
