@@ -1,4 +1,4 @@
-### How to Access Image Resource Directory
+### How to Access Image TLS Directory
 after initialize the PE class you can get access the Image TLS Directory structure by calling `GetImageTlsDirectory()` method. by calling this function, you get the object of `ImageTlsDirectory` class, so you can retrieve the fields, change or modify them.
 
 ```C++
