@@ -1,5 +1,5 @@
-### How to Access Image Resource Directory
-after initialize the PE class you can get access the Image Resource Directory structure by calling `GetLoadConfigDirectory()` method. by calling this function, you get the object of `ImageLoadConfigDirectory` class, so you can retrieve the fields, change or modify them.
+### How to Access Image Load Config Directory
+after initialize the PE class you can get access the Image Load Config Directory structure by calling `GetLoadConfigDirectory()` method. by calling this function, you get the object of `ImageLoadConfigDirectory` class, so you can retrieve the fields, change or modify them.
 
 ```C++
 #include <iostream>
