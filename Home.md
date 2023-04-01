@@ -20,3 +20,4 @@ The POEX project give you access to PE file to exploring into PE-Format and it's
 - [[Image Load Config Directory]]
 - [[Image Base Relocation Directory]]
 - [[Image Delay Import Directory]]
+- [[Image Debug Directory]]
