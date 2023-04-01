@@ -1,4 +1,4 @@
-### How to Access Image Resource Directory
+### How to Access Image Exception Directory
 after initialize the PE class you can get access the Image Exception Directory structure by calling GetImageExceptionDirectory() method. by calling this function, you get the object of `ImageExceptionDirectory` class, so you can retrieve the fields, change or modify them.
 
 ```C++
