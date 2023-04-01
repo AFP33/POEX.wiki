@@ -6,6 +6,7 @@ The POEX project give you access to PE file to exploring into PE-Format and it's
 - [[Download the project and repository]]
 - [[Build the project]]
 - [[Add sample console project to the project]]
+- [[Base Method]]
 - [[Access to IMAGE_DOS_HEADER]]
 - [[Access to IMAGE_NT_HEADER]]
   - [[Access to IMAGE_FILE_HEADER]]
