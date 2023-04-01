@@ -1,5 +1,25 @@
 There is some base method to working with PE files:
 
+### Load File
+there is some method you can use to load a PE file. first of all using file path, second method is using a `vector` of byte.
+```C++
+#include <iostream>
+#include <POEX.h>  // include POEX header
+
+int main()
+{
+    // loading as file path
+    auto pe1 = POEX::PE(L"1.exe");
+
+    // loading as vector of byte
+    std::vector<byte> data  {}; // you need to fill it by data in any method you can.
+    auto pe2 = POEX::PE(data);
+
+    // Other stuff here
+    return 0;
+}
+```
+
 ### Is 64 Bit file
 ```C++
 #include <iostream>
