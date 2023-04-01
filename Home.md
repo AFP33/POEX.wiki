@@ -15,3 +15,4 @@ The POEX project give you access to PE file to exploring into PE-Format and it's
 - [[Export Directory]]
 - [[Import Directory]]
 - [[Image Resource Directory]]
+- [[Image Exception Directory]]
